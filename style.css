@@ -1,9 +1,9 @@
 :root {
-    --bg: #0a0f2c;
-    --card: #11184a;
-    --accent: #2b3cff;
+    --bg: #200505;
+    --card: #460e0e;
+    --accent: #ff2b2b;
     --text: #ffffff;
-    --muted: #c7c9ff;
+    --muted: #ffc7c7;
 }
 
 * {
@@ -22,7 +22,7 @@ body {
     display: flex;
     justify-content: space-between;
     padding: 15px 40px;
-    background: #060a1f;
+    background: #350b0b;
 }
 
 .navbar a {
